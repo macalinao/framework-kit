@@ -92,6 +92,15 @@ export {
 	type TransactionSignOptions,
 } from './features/transactions';
 export {
+	type BuildV1TransactionMessageInput,
+	buildV1TransactionMessage,
+	createV1TransactionMessage,
+	setV1TransactionConfig,
+	type V1BlockhashLifetime,
+	type V1TransactionConfig,
+	type V1TransactionMessage,
+} from './features/transactionsV1';
+export {
 	createWsolHelper,
 	WRAPPED_SOL_MINT,
 	type WsolBalance,
